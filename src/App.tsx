@@ -140,7 +140,7 @@ const jobCategories: JobCategory[] = [
     count: '210+',
     icon: <Award size={22} />,
     image:
-      'https://images.unsplash.com/photo-1530521954074-e64f4810b5d1?w=700&q=80&auto=format&fit=crop',
+      'https://media.istockphoto.com/id/1055442684/photo/searching-the-river-for-wildlife.jpg?s=612x612&w=0&k=20&c=Q-r58UGljBf5oJfOm0wVN8spBJvlRlc7zBKOZcrsbGg=',
     color: '#BB6BD9',
   },
 ]
